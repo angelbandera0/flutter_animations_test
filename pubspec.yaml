@@ -1,0 +1,22 @@
+name: flutter_animation_test
+
+#environment:
+#  sdk: ^3.12.1
+description: Aprende animaciones Flutter desde básico hasta experto.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.1 <4.0.0'   # Compatible con Flutter 3.44.x (Dart 3.10)
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0    # Versión actualizada para Flutter 3.44
+
+flutter:
+  uses-material-design: true
